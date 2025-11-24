@@ -9,12 +9,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/core/config"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/internal/mcp/protocol"
-	"github.com/vertikon/mcp-hulk/internal/mcp/registry"
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/core/config"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/mcp/generators"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/mcp/protocol"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/mcp/registry"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/mcp/validators"
+	"github.com/vertikon/mcp-journey-orchestrator/pkg/logger"
 	"go.uber.org/zap"
 )
 

@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/tools/deployers"
+	"github.com/vertikon/mcp-journey-orchestrator/tools/deployers"
 )
 
 func main() {

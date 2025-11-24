@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/core"
-	"github.com/vertikon/mcp-hulk/internal/ai/knowledge"
-	"github.com/vertikon/mcp-hulk/internal/ai/memory"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/ai/core"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/ai/knowledge"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/ai/memory"
+	"github.com/vertikon/mcp-journey-orchestrator/internal/domain/entities"
+	"github.com/vertikon/mcp-journey-orchestrator/pkg/logger"
 	"go.uber.org/zap"
 )
 

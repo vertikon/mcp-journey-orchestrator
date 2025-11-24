@@ -33,7 +33,7 @@ package main
 
 import (
     "context"
-    "github.com/vertikon/mcp-hulk/tools/generators"
+    "github.com/vertikon/mcp-journey-orchestrator/tools/generators"
 )
 
 func main() {

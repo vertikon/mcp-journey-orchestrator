@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-journey-orchestrator/pkg/logger"
 	"go.uber.org/zap"
 )
 
